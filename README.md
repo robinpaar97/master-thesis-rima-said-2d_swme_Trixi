@@ -33,7 +33,7 @@ scripts follow a different naming scheme, which has two cases:
 
 - Files called `FigureN_2D.pdf` (N = 1 to 5), and their variants `Figure4_1D_slice.pdf`,
   `Figure4_2D.pdf`, `Figure4_radial_2D.pdf` and `Figure5_radial_2D.pdf`, recreate Figures 1 to 5
-  of the 1D paper in 2D. The number in the file name is the number of the corresponding figure in
+  of the 1D paper (by Careaga et al.) in 2D. The number in the file name is the number of the corresponding figure in
   the 1D paper, not the thesis figure number.
 - Files with a descriptive name and no number, such as `Figure_dam_break_2D.pdf`, belong to tests
   that have no counterpart figure in the 1D paper.
